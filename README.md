@@ -4,10 +4,10 @@
 
 ## 始め方
 
-1. `DroneSoccer-Windows-LAN.zip` を開いて **Download** でダウンロードします。
+1. [DroneSoccer-Windows-LAN.zip をダウンロード](https://github.com/ais1204/DroneSoccer-Release/raw/main/DroneSoccer-Windows-LAN.zip)します。
 2. ダウンロードした ZIP を右クリックして **プロパティ** を開きます。**全般** の一番下にある **許可する** にチェックを入れて、**OK** を押します。**許可する** がないときは、そのまま次に進みます。
 3. ZIP を展開します。
-4. 展開したフォルダの `DroneSoccer.exe` を開きます。初めて開くときは 10 秒ほどかかります。
+4. 展開したフォルダの中の `DroneSoccer-LAN` フォルダを開いて、`DroneSoccer.exe` を開きます。初めて開くときは 10 秒ほどかかります。
 
 **ダブルクリックしても何も起きないときは:** 2 をしないで展開すると起きます。Windows はダウンロードしたファイルを開く前に確認の窓を出しますが、Windows 11 の 26H2 では、この窓が画面に見えないまま止まることがあります。展開したフォルダを消して、2 からやり直してください。ダウンロードフォルダに展開したときは、PowerShell で次を実行しても直ります。
 
