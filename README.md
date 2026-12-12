@@ -4,7 +4,7 @@
 
 ## 始め方
 
-1. [DroneSoccer-Windows-LAN.zip をダウンロード](https://github.com/ais1204/DroneSoccer-Release/raw/main/DroneSoccer-Windows-LAN.zip)します。
+1. [DroneSoccer-Windows-LAN.zip をダウンロード](https://github.com/ais1204/DroneSoccer-Release/releases/latest/download/DroneSoccer-Windows-LAN.zip)します。
 2. ダウンロードした ZIP を右クリックして **プロパティ** を開きます。**全般** の一番下にある **許可する** にチェックを入れて、**OK** を押します。**許可する** がないときは、そのまま次に進みます。
 3. ZIP を展開します。
 4. 展開したフォルダの中の `DroneSoccer-LAN` フォルダを開いて、`DroneSoccer.exe` を開きます。初めて開くときは 10 秒ほどかかります。
@@ -137,3 +137,7 @@ Get-ChildItem -Recurse "$env:USERPROFILE\Downloads\DroneSoccer-Windows-LAN" | Un
 ## 開発中です
 
 まだ開発の途中で、別々の PC どうしの対戦は十分に確認できていません。動かないときは、起きたことを作者に知らせてください。
+
+## 同梱しているソフトウェア
+
+このゲームは Unity で作っています。同梱している他者のソフトウェアの表記は [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) にあります（ZIP の中にも同じものが入っています）。
